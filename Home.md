@@ -5,8 +5,8 @@ Welcome to the Ansible wiki!
 * apache
 * koeur 
 
--Wordpress (serveur web)
--Bdd partager sur les deux machines
+* -Wordpress (serveur web)
+* -Bdd partager sur les deux machines
 
 
 
